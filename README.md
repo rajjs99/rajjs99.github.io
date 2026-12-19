@@ -16,7 +16,7 @@ Power BI and business analytics.
 An applied analytics project using practice data to evaluate
 product sales, profitability and business performance.
 
-![Power BI Dashboard](sales_profitability_dashboard.JPG)
+![Power BI Dashboard](https://github.com/rajjs99/rajjs99.github.io/blob/main/sales_profitability_dashboard.JPG)
 
 ### Project Highlights
 
